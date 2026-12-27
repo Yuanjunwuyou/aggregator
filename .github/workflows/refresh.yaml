@@ -7,7 +7,7 @@ on:
 
 concurrency:
   group: ${{ github.repository }}
-  cancel-in-progress: false
+      cancel-in-progress: false
 
 env:
   # time zone
@@ -69,7 +69,6 @@ jobs:
 
       - name: Timestamp
         run: date
-
 
 
 
